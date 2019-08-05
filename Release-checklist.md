@@ -1,3 +1,8 @@
+To allow checkboxes, run in console (and don't refresh page!)
+```
+document.querySelectorAll(".task-list-item-checkbox").forEach(node => node.disabled = false);
+```
+
 # Preparation
 - [ ] Bump version in `Info` class
 - [ ] Bump version in manifest
