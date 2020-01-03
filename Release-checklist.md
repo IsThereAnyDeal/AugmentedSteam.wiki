@@ -19,7 +19,7 @@ document.querySelectorAll(".task-list-item-checkbox").forEach(node => node.disab
 - [ ] Copy extension to release folder
 - [ ] Remove Chrome specific stylesheets (css/*-firefox.css)
 - [ ] Ensure correct manifest is used
-- [ ] Ensure we're using correct DOMPurify version - hash must match with the official release
+- [ ] Ensure we're using correct lib versions - hash must match with the official release: [DOMPurify](https://github.com/cure53/DOMPurify), [idb](https://github.com/jakearchibald/idb), [WebExtension polyfill](https://github.com/mozilla/webextension-polyfill)
 - [ ] *Verify extension from the release folder!*
 
 # Submission
