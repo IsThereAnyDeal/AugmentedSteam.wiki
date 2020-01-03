@@ -4,7 +4,6 @@ document.querySelectorAll(".task-list-item-checkbox").forEach(node => node.disab
 ```
 
 # Preparation
-- [ ] Bump version in `Info` class
 - [ ] Bump version in manifest
 - [ ] Update `changelog.txt`
 - [ ] Update `changelog_new.html`
