@@ -11,13 +11,14 @@ document.querySelectorAll(".task-list-item-checkbox").forEach(node => node.disab
 
 ## Chrome
 - [ ] Copy extension to release folder
-- [ ] Remove firefox specific stylesheets (css/*-firefox.css)
-- [ ] Verify manifest, is correct, not containing Firefox info (`browser_specific_settings` field)
+- [ ] Remove Firefox specific stylesheets (css/*-firefox.css)
+- [ ] Ensure correct manifest is used
 - [ ] *Verify extension from the release folder!*
 
 ## Firefox
-- [ ] Merge `master` to `firefox-master`
-- [ ] Verify manifest, is correct, containing `browser_specific_settings` field
+- [ ] Copy extension to release folder
+- [ ] Remove Chrome specific stylesheets (css/*-firefox.css)
+- [ ] Ensure correct manifest is used
 - [ ] Ensure we're using correct DOMPurify version - hash must match with the official release
 - [ ] *Verify extension from the release folder!*
 
